@@ -1,0 +1,2 @@
+# Self-Optimizing-Thermal-Digital-Twin-for-Compact-Processors
+Designed a self-optimizing Digital Twin for a compact processor with a 3 mm vapor chamber, integrating thermodynamic heat transfer modeling and adaptive ML correction. Enabled real-time telemetry synchronization, predictive thermal control, and cooling efficiency monitoring to enhance stability and reduce throttling in high-performance systems.
